@@ -1,0 +1,10 @@
+C:\Users\LabInfo\Downloads\Solução_Agenda\Projeto_Agenda\obj\Debug\Projeto_Agenda.csproj.AssemblyReference.cache
+C:\Users\LabInfo\Downloads\Solução_Agenda\Projeto_Agenda\obj\Debug\Projeto_Agenda.Formulários.frmCadPessoas.resources
+C:\Users\LabInfo\Downloads\Solução_Agenda\Projeto_Agenda\obj\Debug\Projeto_Agenda.Properties.Resources.resources
+C:\Users\LabInfo\Downloads\Solução_Agenda\Projeto_Agenda\obj\Debug\Projeto_Agenda.csproj.GenerateResource.cache
+C:\Users\LabInfo\Downloads\Solução_Agenda\Projeto_Agenda\obj\Debug\Projeto_Agenda.csproj.CoreCompileInputs.cache
+C:\Users\LabInfo\Downloads\Solução_Agenda\Projeto_Agenda\bin\Debug\Projeto_Agenda.exe.config
+C:\Users\LabInfo\Downloads\Solução_Agenda\Projeto_Agenda\bin\Debug\Projeto_Agenda.exe
+C:\Users\LabInfo\Downloads\Solução_Agenda\Projeto_Agenda\bin\Debug\Projeto_Agenda.pdb
+C:\Users\LabInfo\Downloads\Solução_Agenda\Projeto_Agenda\obj\Debug\Projeto_Agenda.exe
+C:\Users\LabInfo\Downloads\Solução_Agenda\Projeto_Agenda\obj\Debug\Projeto_Agenda.pdb
